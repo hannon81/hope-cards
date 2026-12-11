@@ -1,7 +1,7 @@
-# 013 · 감과 희생 — 카드뉴스 원고
+# 014 · 감과 희생 — 카드뉴스 원고
 
 ## 기본 정보
-- **폴더명:** `013-gam-heesaeng`
+- **폴더명:** `014-gam-heesaeng`
 - **시리즈 라벨:** AI와 나눈 대화 · 01
 - **분량:** 9장, 1080×1350 JPG (`01.jpg` ~ `09.jpg`)
 - **스타일:** 기존 hope-cards와 동일 (상단 수채화 실루엣 + 크림색 하단, 제목 Noto Serif KR Bold, 본문 Noto Serif KR Light, 라벨·푸터 Noto Sans KR)
